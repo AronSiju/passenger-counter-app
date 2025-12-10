@@ -1,0 +1,38 @@
+body {
+    background-image:url("images/passenger.jpg");
+    text-align: center;
+    backdrop-filter:blur(3px);
+}
+
+#increment-btn {
+        width:200px;
+        height:50px;
+        border-radius:20px;
+        background-color: aquamarine;
+        border-color:rgb(201, 24, 104) ;
+}
+
+#save-btn {
+    width:180px;
+    height:50px;
+    border-radius:20px;
+    background-color: aquamarine;
+    border-color:rgb(207, 26, 120)
+}
+
+#count-el {
+    font-size:60px;
+}
+
+#save-el {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#increment-btn:hover {
+    background-color:rgb(27, 162, 147);
+}
+
+#save-btn:hover {
+ background-color:rgb(27, 162, 147);
+}
